@@ -1,0 +1,13 @@
+EGO1 hardware capture AFTER upload through resident Bootloader
+Date: 2026-12-21 20:06:44
+Uploaded via COM3 Bootloader protocol: firmware/build/app/ego1_app.bin (428 bytes, CRC32 0x5F3D1BCD)
+----------------------------------------
+Hello World
+EGO1 Cortex-M3 SoC | LED flow = D2_0 -> D2_7 | key state = 0000
+Hello World
+EGO1 Cortex-M3 SoC | LED flow = D2_0 -> D2_7 | key state = 0000
+Hello World
+EGO1 Cortex-M3 SoC | LED flow = D2_0 -> D2_7 | key state = 0000
+Hello World
+EGO1 Cortex-M3 SoC | LED flow = D2_0 -> D2_7 | key state = 0000
+H

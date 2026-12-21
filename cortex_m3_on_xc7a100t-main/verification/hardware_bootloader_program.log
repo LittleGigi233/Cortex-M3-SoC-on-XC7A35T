@@ -1,0 +1,29 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Dec 21 20:05:26 2026
+# Process ID: 74924
+# Current directory: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main
+# Command line: vivado.exe -mode batch -nojournal -log C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\build_logs\program_bootloader_hardware.log -notrace -source C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\scripts\ego1_program.tcl
+# Log file: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/build_logs/program_bootloader_hardware.log
+# Journal file: 
+#-----------------------------------------------------------
+source {C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\scripts\ego1_program.tcl} -notrace
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+EGO1_HW_TARGET=localhost:3121/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/1234-tulA
+EGO1_XC7A35T_DEVICES=xc7a35t_0
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+EGO1_DEVICE_PART=xc7a35t
+INFO: [Labtools 27-3164] End of startup status: HIGH
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+EGO1_PROGRAM_COMPLETE device=xc7a35t_0 file=C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/flash/EGO1_CortexM3_Bootloader_Flow8_40MHz.bit
+****** Webtalk v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/.Xil/Vivado-74924-LAPTOP-V29LC6JM/webtalk/labtool_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Mon Dec 21 20:05:37 2026...
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 21 20:05:37 2026...

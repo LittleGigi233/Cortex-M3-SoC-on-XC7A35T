@@ -1,0 +1,310 @@
+
+*** Running vivado
+    with args -log tb_top_hdl.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source tb_top_hdl.tcl -notrace
+
+
+****** Vivado v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source tb_top_hdl.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/cm3_core'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+Command: link_design -top tb_top_hdl -part xc7a35tcsg324-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_CORTEXM3_AXI_0_0/cm3_core_CORTEXM3_AXI_0_0.dcp' for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/CORTEXM3_AXI_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_axi_gpio_0_1/cm3_core_axi_gpio_0_1.dcp' for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/axi_gpio_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_axi_uartlite_0_0/cm3_core_axi_uartlite_0_0.dcp' for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/axi_uartlite_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_clk_wiz_0_0/cm3_core_clk_wiz_0_0.dcp' for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/clk_wiz_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_proc_sys_reset_0_0/cm3_core_proc_sys_reset_0_0.dcp' for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/proc_sys_reset_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_swdio_tri_buffer_0_0/cm3_core_swdio_tri_buffer_0_0.dcp' for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/swdio_tri_buffer_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_util_vector_logic_0_0/cm3_core_util_vector_logic_0_0.dcp' for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/util_vector_logic_0'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_xbar_0/cm3_core_xbar_0.dcp' for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/axi_interconnect_0/xbar'
+INFO: [Project 1-454] Reading design checkpoint 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_auto_pc_0/cm3_core_auto_pc_0.dcp' for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/axi_interconnect_0/s00_couplers/auto_pc'
+INFO: [Netlist 29-17] Analyzing 500 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.3
+INFO: [Device 21-403] Loading part xc7a35tcsg324-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+WARNING: [Opt 31-32] Removing redundant IBUF since it is not being driven by a top-level port. dut/cm3_core_wrapper_ut0/cm3_core_i/clk_wiz_0/inst/clkin1_ibufg 
+Resolution: The tool has removed redundant IBUF. To resolve this warning, check for redundant IBUF in the input design.
+WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'dut/cm3_core_wrapper_ut0/cm3_core_i/clk_wiz_0/clk_in1' is not directly connected to top level port. Synthesis is ignored for IBUF_LOW_PWR but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'DRIVE' constraint because net 'dut/cm3_core_wrapper_ut0/cm3_core_i/swdio_tri_buffer_0/swd_i' is not directly connected to top level port. Synthesis is ignored for DRIVE but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'dut/cm3_core_wrapper_ut0/cm3_core_i/swdio_tri_buffer_0/swd_i' is not directly connected to top level port. Synthesis is ignored for IBUF_LOW_PWR but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'dut/cm3_core_wrapper_ut0/cm3_core_i/swdio_tri_buffer_0/swd_i' is not directly connected to top level port. Synthesis is ignored for SLEW but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'DRIVE' constraint because net 'dut/cm3_core_wrapper_ut0/cm3_core_i/swdio_tri_buffer_0/swd_io' is not directly connected to top level port. Synthesis is ignored for DRIVE but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'dut/cm3_core_wrapper_ut0/cm3_core_i/swdio_tri_buffer_0/swd_io' is not directly connected to top level port. Synthesis is ignored for IBUF_LOW_PWR but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'dut/cm3_core_wrapper_ut0/cm3_core_i/swdio_tri_buffer_0/swd_io' is not directly connected to top level port. Synthesis is ignored for SLEW but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'DRIVE' constraint because net 'dut/cm3_core_wrapper_ut0/cm3_core_i/swdio_tri_buffer_0/swd_o' is not directly connected to top level port. Synthesis is ignored for DRIVE but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'dut/cm3_core_wrapper_ut0/cm3_core_i/swdio_tri_buffer_0/swd_o' is not directly connected to top level port. Synthesis is ignored for IBUF_LOW_PWR but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'dut/cm3_core_wrapper_ut0/cm3_core_i/swdio_tri_buffer_0/swd_o' is not directly connected to top level port. Synthesis is ignored for SLEW but preserved for implementation.
+Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_CORTEXM3_AXI_0_0/cm3_core_CORTEXM3_AXI_0_0.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/CORTEXM3_AXI_0/inst'
+Finished Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_CORTEXM3_AXI_0_0/cm3_core_CORTEXM3_AXI_0_0.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/CORTEXM3_AXI_0/inst'
+Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_clk_wiz_0_0/cm3_core_clk_wiz_0_0_board.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/clk_wiz_0/inst'
+Finished Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_clk_wiz_0_0/cm3_core_clk_wiz_0_0_board.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/clk_wiz_0/inst'
+Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_clk_wiz_0_0/cm3_core_clk_wiz_0_0.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/clk_wiz_0/inst'
+INFO: [Timing 38-35] Done setting XDC timing constraints. [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_clk_wiz_0_0/cm3_core_clk_wiz_0_0.xdc:57]
+INFO: [Timing 38-2] Deriving generated clocks [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_clk_wiz_0_0/cm3_core_clk_wiz_0_0.xdc:57]
+get_clocks: Time (s): cpu = 00:00:09 ; elapsed = 00:00:08 . Memory (MB): peak = 1275.102 ; gain = 532.703
+Finished Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_clk_wiz_0_0/cm3_core_clk_wiz_0_0.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/clk_wiz_0/inst'
+Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_proc_sys_reset_0_0/cm3_core_proc_sys_reset_0_0_board.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/proc_sys_reset_0/U0'
+Finished Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_proc_sys_reset_0_0/cm3_core_proc_sys_reset_0_0_board.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/proc_sys_reset_0/U0'
+Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_proc_sys_reset_0_0/cm3_core_proc_sys_reset_0_0.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/proc_sys_reset_0/U0'
+Finished Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_proc_sys_reset_0_0/cm3_core_proc_sys_reset_0_0.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/proc_sys_reset_0/U0'
+Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_axi_gpio_0_1/cm3_core_axi_gpio_0_1_board.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/axi_gpio_0/U0'
+Finished Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_axi_gpio_0_1/cm3_core_axi_gpio_0_1_board.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/axi_gpio_0/U0'
+Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_axi_gpio_0_1/cm3_core_axi_gpio_0_1.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/axi_gpio_0/U0'
+Finished Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_axi_gpio_0_1/cm3_core_axi_gpio_0_1.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/axi_gpio_0/U0'
+Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_axi_uartlite_0_0/cm3_core_axi_uartlite_0_0_board.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/axi_uartlite_0/U0'
+Finished Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_axi_uartlite_0_0/cm3_core_axi_uartlite_0_0_board.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/axi_uartlite_0/U0'
+Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_axi_uartlite_0_0/cm3_core_axi_uartlite_0_0.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/axi_uartlite_0/U0'
+Finished Parsing XDC File [c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_axi_uartlite_0_0/cm3_core_axi_uartlite_0_0.xdc] for cell 'dut/cm3_core_wrapper_ut0/cm3_core_i/axi_uartlite_0/U0'
+Parsing XDC File [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc]
+WARNING: [Vivado 12-584] No ports matched 'clk'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:1]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:1]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'swclk'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:2]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:2]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'key[3]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:3]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:3]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'key[2]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:4]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:4]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'key[1]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:5]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:5]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'key[0]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:6]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:6]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[3]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:7]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:7]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[2]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:8]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:8]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[1]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:9]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:9]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[0]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:10]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:10]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'rst_n'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:11]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:11]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'uart_rxd'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:12]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:12]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'uart_txd'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:13]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:13]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'swdio'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:14]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:14]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'clk'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:20]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:20]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'rst_n'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:21]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:21]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[0]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:24]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:24]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[1]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:25]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:25]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[2]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:26]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:26]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'led[3]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:27]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:27]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'key[0]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:30]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:30]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'key[1]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:31]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:31]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'key[2]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:32]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:32]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'key[3]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:33]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:33]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'uart_rxd'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:36]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:36]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'uart_txd'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:37]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:37]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'swclk'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:40]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:40]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'swdio'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:41]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:41]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'clk'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:44]
+CRITICAL WARNING: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports clk]'. [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc:44]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+Finished Parsing XDC File [C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/xdc/top_hdl.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1275.102 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 1 instances
+
+21 Infos, 40 Warnings, 29 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:16 ; elapsed = 00:00:21 . Memory (MB): peak = 1275.102 ; gain = 902.980
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35t'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.727 . Memory (MB): peak = 1275.102 ; gain = 0.000
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 10e890491
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.510 . Memory (MB): peak = 1287.742 ; gain = 12.641
+
+Starting Logic Optimization Task
+
+Phase 1 Retarget
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 1 Retarget | Checksum: 125c4a070
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.871 . Memory (MB): peak = 1375.641 ; gain = 0.000
+INFO: [Opt 31-389] Phase Retarget created 120 cells and removed 161 cells
+INFO: [Opt 31-1021] In phase Retarget, 1 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 2 Constant propagation
+INFO: [Opt 31-138] Pushed 3 inverter(s) to 22 load pin(s).
+Phase 2 Constant propagation | Checksum: d87ee610
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 1375.641 ; gain = 0.000
+INFO: [Opt 31-389] Phase Constant propagation created 465 cells and removed 1509 cells
+INFO: [Opt 31-1021] In phase Constant propagation, 1 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 3 Sweep
+Phase 3 Sweep | Checksum: 1209ce647
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1375.641 ; gain = 0.000
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 16551 cells
+
+Phase 4 BUFG optimization
+Phase 4 BUFG optimization | Checksum: 1209ce647
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1375.641 ; gain = 0.000
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 5 Shift Register Optimization
+Phase 5 Shift Register Optimization | Checksum: 6ad3aa18
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1375.641 ; gain = 0.000
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 6 Post Processing Netlist
+Phase 6 Post Processing Netlist | Checksum: 6ad3aa18
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1375.641 ; gain = 0.000
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |             120  |             161  |                                              1  |
+|  Constant propagation         |             465  |            1509  |                                              1  |
+|  Sweep                        |               0  |           16551  |                                              0  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                              0  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1375.641 ; gain = 0.000
+Ending Logic Optimization Task | Checksum: 6ad3aa18
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1375.641 ; gain = 0.000
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+Ending Power Optimization Task | Checksum: 6ad3aa18
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 1375.641 ; gain = 0.000
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 6ad3aa18
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1375.641 ; gain = 0.000
+
+Starting Netlist Obfuscation Task
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1375.641 ; gain = 0.000
+Ending Netlist Obfuscation Task | Checksum: 6ad3aa18
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1375.641 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+39 Infos, 40 Warnings, 29 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1375.641 ; gain = 100.539
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1375.641 ; gain = 0.000
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1375.641 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.runs/impl_2/tb_top_hdl_opt.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_drc -file tb_top_hdl_drc_opted.rpt -pb tb_top_hdl_drc_opted.pb -rpx tb_top_hdl_drc_opted.rpx
+Command: report_drc -file tb_top_hdl_drc_opted.rpt -pb tb_top_hdl_drc_opted.pb -rpx tb_top_hdl_drc_opted.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Coretcl 2-168] The results of DRC are in file C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.runs/impl_2/tb_top_hdl_drc_opted.rpt.
+report_drc completed successfully
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35t'
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+Starting Placer Task
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 2 CPUs
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1375.641 ; gain = 0.000
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 00000000
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 1375.641 ; gain = 0.000
+Phase 1 Placer Initialization | Checksum: 00000000
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 1375.641 ; gain = 0.000
+ERROR: [Place 30-494] The design is empty
+Resolution: Check if opt_design has removed all the leaf cells of your design.  Check whether you have instantiated and connected all of the top level ports.
+Ending Placer Task | Checksum: 00000000
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.024 . Memory (MB): peak = 1375.641 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+54 Infos, 40 Warnings, 29 Critical Warnings and 2 Errors encountered.
+place_design failed
+ERROR: [Common 17-69] Command failed: Placer could not place all instances
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  8 09:34:42 2026...

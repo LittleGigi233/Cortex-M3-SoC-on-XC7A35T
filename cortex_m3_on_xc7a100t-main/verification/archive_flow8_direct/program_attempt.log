@@ -1,0 +1,37 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sun Dec 20 20:25:43 2026
+# Process ID: 77220
+# Current directory: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main
+# Command line: vivado.exe -mode batch -nojournal -log C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\build_logs\program.log -notrace -source C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\scripts\ego1_program.tcl
+# Log file: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/build_logs/program.log
+# Journal file: 
+#-----------------------------------------------------------
+source {C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\scripts\ego1_program.tcl} -notrace
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2018.3
+  **** Build date : Dec  7 2018-00:40:27
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+
+EGO1_HW_TARGET=localhost:3121/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3121/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+EGO1_OPEN_TARGET_FAILED=ERROR: [Common 17-39] 'open_hw_target' failed due to earlier errors.
+
+EGO1_PROGRAM_NOT_DONE: no XC7A35T detected. Check EGO1 power and the USB-JTAG cable/port.
+****** Webtalk v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/.Xil/Vivado-77220-LAPTOP-V29LC6JM/webtalk/labtool_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Sun Dec 20 20:25:55 2026...
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 20 20:25:55 2026...

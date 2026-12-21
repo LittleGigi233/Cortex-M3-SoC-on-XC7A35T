@@ -1,0 +1,21 @@
+EGO1 Cortex-M3 hardware UART capture
+Date: 2026-12-21 19:01:30
+Port: COM3, 115200 8N1
+Bitstream: flash/EGO1_CortexM3_40MHz.bit
+----------------------------------------
+Hello World
+EGO1 Cortex-M3 SoC | key state = 0000
+Hello World
+EGO1 Cortex-M3 SoC | key state = 0000
+Hello World
+EGO1 Cortex-M3 SoC | key state = 0000
+Hello World
+EGO1 Cortex-M3 SoC | key state = 0000
+Hello World
+EGO1 Cortex-M3 SoC | key state = 0000
+Hello World
+EGO1 Cortex-M3 SoC | key state = 0000
+Hello World
+EGO1 Cortex-M3 SoC | key state = 0000
+Hello World
+EGO1 Cortex-M3 SoC | key state = 0000

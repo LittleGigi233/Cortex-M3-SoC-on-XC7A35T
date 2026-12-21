@@ -1,0 +1,49 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sun Dec 20 19:38:41 2026
+# Process ID: 30680
+# Current directory: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main
+# Command line: vivado.exe -mode batch -nojournal -log C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\build_logs\clock_100m.log -notrace -source C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\scripts\ego1_clock_100m.tcl
+# Log file: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/build_logs/clock_100m.log
+# Journal file: 
+#-----------------------------------------------------------
+source {C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\scripts\ego1_clock_100m.tcl} -notrace
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/cm3_core'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+Adding cell -- xilinx.com:module_ref:swdio_tri_buffer:1.0 - swdio_tri_buffer_0
+Adding cell -- Arm.com:CortexM:CORTEXM3_AXI:1.1 - CORTEXM3_AXI_0
+Adding cell -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_0
+Adding cell -- xilinx.com:ip:axi_interconnect:2.1 - axi_interconnect_0
+Adding cell -- xilinx.com:ip:axi_crossbar:2.1 - xbar
+Adding cell -- xilinx.com:ip:axi_protocol_converter:2.1 - auto_pc
+Adding cell -- xilinx.com:ip:axi_uartlite:2.0 - axi_uartlite_0
+Adding cell -- xilinx.com:ip:clk_wiz:6.0 - clk_wiz_0
+Adding cell -- xilinx.com:ip:proc_sys_reset:5.0 - proc_sys_reset_0
+Adding cell -- xilinx.com:ip:util_vector_logic:2.0 - util_vector_logic_0
+Adding cell -- xilinx.com:ip:xlconstant:1.1 - xlconstant_0
+Adding cell -- xilinx.com:ip:xlconstant:1.1 - xlconstant_1
+Adding cell -- xilinx.com:ip:xlconstant:1.1 - xlconstant_2
+WARNING: [BD 41-1731] Type mismatch between connected pins: /CORTEXM3_AXI_0/SYSRESETREQ(undef) and /proc_sys_reset_0/mb_debug_sys_rst(rst)
+Successfully read diagram <cm3_core> from BD file <C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/cm3_core.bd>
+EGO1_CLK_BEFORE_PRIM=50
+EGO1_CLK_BEFORE_PERIOD=20.000
+EGO1_CLK_BEFORE_MULT=20.000
+EGO1_CLK_BEFORE_DIV=20.000
+EGO1_CLK_AFTER_PRIM=100.000
+EGO1_CLK_AFTER_PERIOD=10.000
+EGO1_CLK_AFTER_MULT=10.000
+EGO1_CLK_AFTER_DIV=20.000
+WARNING: [Arm.com:CortexM:CORTEXM3_AXI:1.1-4] /CORTEXM3_AXI_0: Could not determine interrupt input port type - using default interrupt type Rising Edge. Please change this manually if necessary.
+WARNING: [BD 41-237] Bus Interface property AWUSER_WIDTH does not match between /axi_interconnect_0/s00_couplers/auto_pc/S_AXI(0) and /CORTEXM3_AXI_0/CM3_SYS_AXI3(1)
+WARNING: [BD 41-237] Bus Interface property ARUSER_WIDTH does not match between /axi_interconnect_0/s00_couplers/auto_pc/S_AXI(0) and /CORTEXM3_AXI_0/CM3_SYS_AXI3(1)
+ERROR: [BD 41-238] Port/Pin property FREQ_HZ does not match between /clk_wiz_0/clk_in1(100000000) and /cm3_clk(50000000)
+can't read "valid_msg": no such variable
+    while executing
+"puts "EGO1_BD_VALIDATE_RC=$valid_rc MSG=$valid_msg""
+    (file "C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\scripts\ego1_clock_100m.tcl" line 32)
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 20 19:38:58 2026...

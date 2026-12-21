@@ -1,0 +1,11 @@
+===================================
+Configuration Memory information
+===================================
+File Format        MCS
+Interface          SPIX4
+Size               16M
+Start Address      0x00000000
+End Address        0x00FFFFFF
+
+Addr1         Addr2         Date                    File(s)
+0x00000000    0x00100573    Dec 21 19:29:21 2026    C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/flash/EGO1_CortexM3_Flow8_40MHz.bit

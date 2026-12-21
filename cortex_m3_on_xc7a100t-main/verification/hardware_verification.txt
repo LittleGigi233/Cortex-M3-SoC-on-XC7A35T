@@ -1,0 +1,139 @@
+EGO1 hardware verification — resident UART Bootloader
+===================================================
+Date: 2026-12-21 20:05–20:07 Asia/Shanghai
+Board: red EGo1 V2.2, silkscreen ES-328-V2.2, XC7A35T-1CSG324C.
+Host link: FTDI channel A JTAG + channel B COM3 (115200 8N1).
+The returned board was found connected; JP2 remained on JTAG side.
+
+1. BOOTLOADER BITSTREAM PROGRAMMED ON REAL BOARD
+------------------------------------------------
+Vivado Hardware Manager / hw_server on localhost:3121 detected xc7a35t_0.
+At 20:05:37 the newly built Bootloader bitstream was programmed:
+
+  EGO1_PROGRAM_COMPLETE device=xc7a35t_0 file=.../EGO1_CortexM3_Bootloader_Flow8_40MHz.bit
+  End of startup status: HIGH
+  Device xc7a35t ... is programmed with a design that has no supported debug core(s).
+
+Evidence: verification/hardware_bootloader_program.log.
+
+After the Bootloader's 2 s timeout the embedded default app ran on the physical
+XC7A35T. COM3 captured three complete groups:
+  Hello World
+  EGO1 Cortex-M3 SoC | LED flow = D2_0 -> D2_7 | key state = 0000
+
+2. REAL COM3 UPLOAD OF DISTINGUISHABLE DEMO APP
+-----------------------------------------------
+The actual PowerShell uploader scripts/upload_app.ps1 was used. Its arguments:
+  -Image sim/upload_demo/demo_app.bin -ResetWindowSeconds 30
+Demo image: 136 bytes, CRC-32 0xF28B7252 (same binary verified in RTL).
+The uploader opened COM3, waited for a reset-induced Bootloader start, read:
+
+  [BOOT] EGO1 Cortex-M3 UART bootloader v1.0
+  [BOOT] Send U within 2 s to upload; otherwise run the stored app.
+  Uploading application through COM UART...
+  Upload OK: bootloader accepted the CRC and jumped into the new M3 application.
+  --- application UART output ---
+  [BOOT] Starting application.
+  UPLOAD DEMO OK
+
+This is real hardware proof that UART bytes entered the M3, Bootloader validated
+the file header/CRC/length and overwrote its ITCM application region, then
+jumped to the uploaded demo (not the default flow8 app) and the demo executed.
+The demo also sets GPIO=0xAA instead of the default one-hot flow.
+
+Evidence: verification/hardware_bootloader_upload_demo.log.
+
+3. REAL COM3 UPLOAD OF FORMAL 428-BYTE FLOW8 APP
+------------------------------------------------
+The uploader was run again with its default real payload:
+  firmware/build/app/ego1_app.bin, 428 bytes, CRC-32 0x5F3D1BCD.
+It again saw the Bootloader banner, sent U/header/payload and reported:
+
+  Upload OK: bootloader accepted the CRC and jumped into the new M3 application.
+  [BOOT] Starting application.
+  Hello World
+
+Immediately afterwards a 7 s COM3 capture received four complete groups:
+  Hello World
+  EGO1 Cortex-M3 SoC | LED flow = D2_0 -> D2_7 | key state = 0000
+(plus the first 'H' of the next group at capture end).
+So the formal application was uploaded over UART, executed on the M3, drove the
+eight-LED flow and printed over AXI UART. No Vivado synthesis happened between
+the Bootloader bitstream build and these uploads.
+
+Evidence:
+- verification/hardware_bootloader_upload_real_app.log
+- verification/hardware_bootloader_uart_capture.txt
+
+Reset note: to restart Bootloader on demand during this automated test, the
+same already-built Bootloader bitstream was re-downloaded over JTAG (which
+reconfigures FPGA and restarts CPU). The user can instead short-press RST S6 or
+power-cycle when the bitstream is present. The uploader implementation itself
+and its actual COM3 upload were exercised end-to-end on hardware.
+The board was left powered and running the formal 428-byte app uploaded via
+Bootloader; the FPGA configuration is volatile and loading .bit over JTAG is
+still required after power is lost (unless a boot image is stored in QSPI Flash).
+
+4. PREVIOUS DIRECT-FLOW8 HARDWARE EVIDENCE (retained in archive)
+---------------------------------------------------------------
+Before the Bootloader architecture, the direct eight-LED flow8 bitstream was
+also programmed and visually confirmed by the user ("I see the running lights
+blinking, no problem"). Earlier four-LED firmware produced live COM3 UART
+output captured in verification/archive_4led/programmed_uart_capture.txt.
+
+5. ONE-CLICK PYTHON/BAT LAUNCHER VERIFIED ON REAL BOARD
+--------------------------------------------------------
+2026-12-21 20:11, the user-facing command
+  一键编译上传.bat --no-pause
+was launched while the board was still connected.
+It selected Python, compiled the unmodified firmware/main.c with the bundled
+.tools/arm-gnu compiler, produced 428-byte ego1_app.bin CRC32=0x5F3D1BCD,
+started a temporary hw_server, and reloaded the EXISTING Bootloader bitstream
+over JTAG to reset the CPU (no synthesis, no new bitstream).
+The uploader saw [BOOT], uploaded the newly compiled image through COM3, and
+reported Upload OK followed by the real application UART output Hello World.
+The initial version shut down its temporary hardware server at that time. It
+was subsequently changed to keep hw_server in the background for reuse, because
+abruptly killing the server repeatedly could wedge FTDI COM3 access until USB
+replug; the final multi-C/game tests below used the persistent background server.
+Full console evidence: verification/oneclick_hardware_test.log.
+
+6. NUMBERED MULTI-C MENU AND UART GUESSING GAME VERIFIED ON REAL BOARD
+-----------------------------------------------------------------------
+The launcher now scans firmware/*.c (excluding bootloader.c) and prints:
+  [1] main.c  (default eight-LED flow app)
+  [2] guess_game.c
+Selecting 2 compiled a new 3796-byte bare-metal C game with the bundled GCC
+plus its libgcc.a software-double helpers. CRC32 was 0x76FD23EB and the one-click
+script uploaded it over real COM3 to Bootloader. The actual UART then showed:
+  EGO1 Cortex-M3 猜数字游戏
+  输入小数或整数后回车；答错扣一次机会，共 7 次。
+  请猜一个数:
+Tests on the physical M3 over UART:
+- "abc" -> echo abc, "请输入数字", prompt again (did not consume a chance).
+- "3" -> "小了"; "3.1415926941148647" -> "答对了", printed answer, any-key -> game over.
+- 114, 514, 78, 91 -> each "大了" and next prompt; fifth 42.7 -> "答对了",
+  final "答案是: 42.7", any-key -> "游戏结束".
+- Seven guesses of 0 -> seven "小了" responses; after the seventh, no eighth
+  prompt, final answer 3.1415926941148647 and any-key -> "游戏结束".
+The uploader's .NET SerialPort encoding was changed to UTF-8 so these Chinese
+prompts display correctly. Finally selecting menu 1 recompiled and reuploaded
+main.c (428 bytes, CRC 0x5F3D1BCD), restored the default flow app; board left
+running that default app.
+Evidence: verification/guess_game_hardware_test.txt, guess_game_upload.log,
+guess_game_easter_uart.txt, guess_game_loss_uart.txt,
+oneclick_menu_main_restore.log.
+
+7. FINAL GUESSING GAME 4336-BYTE BUILD: IDLE-SUBMIT + R RESTART ON HARDWARE
+---------------------------------------------------------------------------
+The latest firmware (4336 bytes, CRC32 0x2D909E92) was uploaded over COM3 on
+the real board. With no CR/LF bytes sent:
+- sending only "456" echoed at 300ms, then at 800ms produced "大了" and the next prompt;
+- sending only "R" restarted the game after about 500ms idle;
+- after easter 114,514,78,91,42.7 produced answer 42.7, lowercase r ended/restarted;
+- after restart the displayed pi value won normally and printed answer 3.1415926941148647,
+  proving answer was reset; first guess 42.7 after another restart gave "大了", proving
+  history was cleared; seven zeros exhausted the restarted seven chances and R restarted again.
+The board was left at a fresh restarted prompt with seven chances.
+Evidence: guess_game_restart_upload.log, guess_game_restart_uart.txt,
+guess_game_restart_after_loss_uart.txt, guess_game_hardware_test.txt.

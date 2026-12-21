@@ -1,0 +1,65 @@
+EGO1 hardware programming and verification record
+===============================================
+Dates: 2026-12-20/21, Asia/Shanghai
+Tool: Vivado 2018.3 hardware manager / hw_server, FTDI USB bridge.
+
+FINAL OUTCOME: PROGRAMMED AND UART-VERIFIED
+-------------------------------------------
+2026-12-21 19:01:16
+Fresh hw_server (localhost:3122) target:
+  localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+Detected device:
+  xc7a35t_0    part=xc7a35t
+Programmed file:
+  C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/flash/EGO1_CortexM3_40MHz.bit
+Vivado messages:
+  INFO: [Labtools 27-3164] End of startup status: HIGH
+  INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed
+  INFO: [Labtools 27-1434] with a design that has no supported debug core(s) in it.
+  EGO1_PROGRAM_COMPLETE device=xc7a35t_0 part=xc7a35t ...
+Full evidence: verification/program_success.log (also verification/programmed_uart_capture.txt).
+
+Post-program live hardware UART capture:
+- Port COM3, 115200 baud, 8 data bits, no parity, 1 stop bit, no flow control.
+- Captured 416 characters in 8 seconds (verification/programmed_uart_capture.txt).
+- Captured output:
+    Hello World
+    EGO1 Cortex-M3 SoC | key state = 0000
+  (eight groups in eight seconds, including the boot greeting).
+- This proves that the programmed XC7A35T is executing the rebuilt Cortex-M3
+  program from ITCM, that the core clock/SysTick loop is running, and that the
+  AXI GPIO + AXI UART Lite path reaches the physical EGO1 USB bridge. The
+  firmware writes the LEDs on and off around the two delays before each repeat.
+  No optical/camera recording of the LEDs was made in this session; the user
+  can confirm the four green LEDs visually.
+
+Board / USB identification (corrected)
+--------------------------------------
+The user's photographs show an E-Elements EGO1 revision marked ES-328-V2.2:
+- red EGO1 PCB, Xilinx Artix-7 (FPGA), board powered with the slide switch ON;
+- single J6 connector silkscreened "JTAG & UART";
+- onboard FTDI FT2232H-class dual-channel bridge U14 (VID 0403 PID 6010),
+  BusReportedDeviceDesc="TUL", serial string "1234-TUL";
+- channel A is the JTAG interface (hw_server target 1234-tulA);
+- channel B is the serial port COM3.
+Thus the earlier guess that "TUL" necessarily meant a PYNQ-Z2 and the earlier
+claim that EGO1 uses CP2102 for this revision were both wrong. Official EGo1
+V2.2 documentation describes a combined USB-UART/JTAG interface on J6.
+
+Why the first JTAG scans returned zero devices
+----------------------------------------------
+- With the board in its QSPI boot-jumper position, the FTDI target was visible
+  as 1234-tulA but open_hw_target returned Labtools 27-2269 "No devices
+  detected". Multiple fresh servers/driver handles gave the same result.
+- The user was asked to move JP2 (silkscreen QSPI | JTAG) from QSPI to JTAG.
+  A watcher was left polling a fresh hw_server. After that physical adjustment
+  it detected xc7a35t_0 and programmed the device successfully; no Vivado GUI
+  click was required.
+- Historical failed probes are retained in build_logs/program.log,
+  build_logs/program_recheck_2311.log, build_logs/wait_program*.log.
+
+Useful reproduction commands
+----------------------------
+Program (no GUI conflict): scripts/ego1_program.tcl with a running hw_server.
+Auto-detect after changing jumper: scripts/ego1_wait_program.tcl.
+UART capture: open the FTDI COM port at 115200 8N1 and read for 8 s.

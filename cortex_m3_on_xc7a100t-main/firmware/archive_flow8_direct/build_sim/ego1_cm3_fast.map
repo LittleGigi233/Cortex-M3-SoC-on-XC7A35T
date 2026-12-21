@@ -1,0 +1,138 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 firmware\build\startup.o
+ .data          0x00000000        0x0 firmware\build\startup.o
+ .bss           0x00000000        0x0 firmware\build\startup.o
+ .group         0x00000000        0xc firmware\build_sim\main_fast.o
+ .group         0x00000000        0xc firmware\build_sim\main_fast.o
+ .text          0x00000000        0x0 firmware\build_sim\main_fast.o
+ .data          0x00000000        0x0 firmware\build_sim\main_fast.o
+ .bss           0x00000000        0x0 firmware\build_sim\main_fast.o
+ .comment       0x00000000       0x3a firmware\build_sim\main_fast.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+ITCM             0x00000000         0x00010000         xr
+DTCM             0x20000000         0x00010000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD firmware\build\startup.o
+LOAD firmware\build_sim\main_fast.o
+
+.text           0x00000000      0x1a8
+ *(.vectors)
+ .vectors       0x00000000       0x40 firmware\build\startup.o
+                0x00000000                g_vectors
+ *(.text*)
+ .text.Reset_Handler
+                0x00000040       0x48 firmware\build\startup.o
+                0x00000040                Reset_Handler
+ .text.uart_putc
+                0x00000088       0x10 firmware\build_sim\main_fast.o
+ .text.uart_puts
+                0x00000098       0x12 firmware\build_sim\main_fast.o
+ .text.Default_Handler
+                0x000000aa        0x4 firmware\build_sim\main_fast.o
+                0x000000aa                Default_Handler
+ *fill*         0x000000ae        0x2 
+ .text.SysTick_Handler
+                0x000000b0       0x10 firmware\build_sim\main_fast.o
+                0x000000b0                SysTick_Handler
+ .text.startup.main
+                0x000000c0       0x9c firmware\build_sim\main_fast.o
+                0x000000c0                main
+ *(.rodata*)
+ .rodata.main.str1.1
+                0x0000015c       0x4a firmware\build_sim\main_fast.o
+                                 0x4d (size before relaxing)
+                0x000001a8                        . = ALIGN (0x4)
+ *fill*         0x000001a6        0x2 
+
+.glue_7         0x000001a8        0x0
+ .glue_7        0x000001a8        0x0 linker stubs
+
+.glue_7t        0x000001a8        0x0
+ .glue_7t       0x000001a8        0x0 linker stubs
+
+.vfp11_veneer   0x000001a8        0x0
+ .vfp11_veneer  0x000001a8        0x0 linker stubs
+
+.v4_bx          0x000001a8        0x0
+ .v4_bx         0x000001a8        0x0 linker stubs
+
+.iplt           0x000001a8        0x0
+ .iplt          0x000001a8        0x0 firmware\build\startup.o
+
+.rel.dyn        0x000001a8        0x0
+ .rel.iplt      0x000001a8        0x0 firmware\build\startup.o
+
+.data           0x20000000        0x0 load address 0x000001a8
+                0x20000000                        __data_start = .
+ *(.data*)
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        __data_end = .
+                0x000001a8                        __data_load = LOADADDR (.data)
+
+.igot.plt       0x20000000        0x0 load address 0x000001a8
+ .igot.plt      0x20000000        0x0 firmware\build\startup.o
+
+.bss            0x20000000        0x4 load address 0x000001a8
+                0x20000000                        __bss_start = .
+ *(.bss*)
+ .bss.tick_ms   0x20000000        0x4 firmware\build_sim\main_fast.o
+ *(COMMON)
+                0x20000004                        . = ALIGN (0x4)
+                0x20000004                        __bss_end = .
+                0x20010000                        __stack_top = (ORIGIN (DTCM) + LENGTH (DTCM))
+
+/DISCARD/
+ *(.ARM.exidx*)
+ *(.comment)
+OUTPUT(firmware\build_sim\ego1_cm3_fast.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2f
+ .ARM.attributes
+                0x00000000       0x21 firmware\build\startup.o
+ .ARM.attributes
+                0x00000021       0x2d firmware\build_sim\main_fast.o
+
+.debug_info     0x00000000      0x295
+ .debug_info    0x00000000      0x295 firmware\build_sim\main_fast.o
+
+.debug_abbrev   0x00000000      0x1a7
+ .debug_abbrev  0x00000000      0x1a7 firmware\build_sim\main_fast.o
+
+.debug_loclists
+                0x00000000       0xb6
+ .debug_loclists
+                0x00000000       0xb6 firmware\build_sim\main_fast.o
+
+.debug_aranges  0x00000000       0x40
+ .debug_aranges
+                0x00000000       0x40 firmware\build_sim\main_fast.o
+
+.debug_rnglists
+                0x00000000       0x56
+ .debug_rnglists
+                0x00000000       0x56 firmware\build_sim\main_fast.o
+
+.debug_macro    0x00000000      0xe74
+ .debug_macro   0x00000000       0x60 firmware\build_sim\main_fast.o
+ .debug_macro   0x00000060      0xac6 firmware\build_sim\main_fast.o
+ .debug_macro   0x00000b26      0x34e firmware\build_sim\main_fast.o
+
+.debug_line     0x00000000      0x27d
+ .debug_line    0x00000000      0x27d firmware\build_sim\main_fast.o
+
+.debug_str      0x00000000     0x39a2
+ .debug_str     0x00000000     0x39a2 firmware\build_sim\main_fast.o
+                               0x3b0f (size before relaxing)
+
+.debug_frame    0x00000000       0x78
+ .debug_frame   0x00000000       0x78 firmware\build_sim\main_fast.o

@@ -1,0 +1,540 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Dec 21 18:59:16 2026
+# Process ID: 80208
+# Current directory: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main
+# Command line: vivado.exe -mode batch -nojournal -log C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\build_logs\wait_program_jtagmode.log -notrace -source C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\scripts\ego1_wait_program.tcl
+# Log file: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/build_logs/wait_program_jtagmode.log
+# Journal file: 
+#-----------------------------------------------------------
+source {C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\scripts\ego1_wait_program.tcl} -notrace
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3122
+EGO1_WAIT_TARGET=localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+EGO1_WAITING attempt=10
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+EGO1_WAITING attempt=20
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+EGO1_WAITING attempt=30
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+EGO1_WAITING attempt=40
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+ERROR: [Labtools 27-2269] No devices detected on target localhost:3122/xilinx_tcf/Xilinx/1234-tulA.
+Check cable connectivity and that the target board is powered up then
+use the disconnect_hw_server and connect_hw_server to re-register this hardware target.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+EGO1_WAITING attempt=50
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+EGO1_WAITING attempt=60
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+EGO1_WAITING attempt=70
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+EGO1_WAITING attempt=80
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+EGO1_WAITING attempt=90
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+INFO: [Common 17-14] Message 'Labtoolstcl 44-466' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+EGO1_WAITING attempt=100
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+EGO1_WAITING attempt=110
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+EGO1_WAITING attempt=120
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+EGO1_WAITING attempt=130
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+EGO1_WAITING attempt=140
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+WARNING: [Labtoolstcl 44-27] No hardware targets exist on the server [localhost:3122]
+Check to make sure the cable targets connected to this machine are properly connected
+and powered up, then use the refresh_hw_server command to re-register the hardware targets.
+INFO: [Common 17-14] Message 'Labtoolstcl 44-27' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+EGO1_WAITING attempt=150
+EGO1_WAITING attempt=160
+EGO1_WAITING attempt=170
+EGO1_WAITING attempt=180
+EGO1_WAITING attempt=190
+EGO1_WAITING attempt=200
+EGO1_WAITING attempt=210
+EGO1_DETECTED=xc7a35t_0
+EGO1_DETECTED_PART=xc7a35t DEVICE=xc7a35t_0
+INFO: [Labtools 27-3164] End of startup status: HIGH
+INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+EGO1_PROGRAM_COMPLETE device=xc7a35t_0 part=xc7a35t file=C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/flash/EGO1_CortexM3_40MHz.bit
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3122/xilinx_tcf/Xilinx/1234-tulA
+****** Webtalk v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/.Xil/Vivado-80208-LAPTOP-V29LC6JM/webtalk/labtool_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Mon Dec 21 19:01:16 2026...
+EGO1_WAIT_PROGRAM_SUCCESS
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 21 19:01:16 2026...

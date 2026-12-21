@@ -1,0 +1,29 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Tue Dec  8 10:19:15 2026
+# Process ID: 16608
+# Current directory: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent122948 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\vivado_prj\vivado_prj.xpr
+# Log file: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado.log
+# Journal file: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.xpr
+INFO: [Project 1-313] Project file moved from 'D:/fpga_study/ARM/cortex_m3_on_xc7a100t/vivado_prj' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/cm3_core'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+open_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:07 . Memory (MB): peak = 862.344 ; gain = 209.734
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Tue Dec  8 10:21:48 2026] Launched synth_1...
+Run output will be captured here: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.runs/synth_1/runme.log
+[Tue Dec  8 10:21:48 2026] Launched impl_1...
+Run output will be captured here: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.runs/impl_1/runme.log
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  8 11:20:32 2026...

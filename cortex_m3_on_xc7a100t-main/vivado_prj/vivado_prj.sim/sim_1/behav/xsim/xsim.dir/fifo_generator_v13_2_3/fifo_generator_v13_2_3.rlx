@@ -1,0 +1,7 @@
+0.6
+2018.3
+Dec  7 2018
+00:33:28
+C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ipshared/64f4/hdl/fifo_generator_v13_2_rfs.v,1648394390,verilog,,,,fifo_generator_v13_2_3,,,../../../../../bd/cm3_core/ipshared/85a3;../../../../../bd/cm3_core/ipshared/ea75/rtl;../../../../../bd/cm3_core/ipshared/ec67/hdl,,,,,
+C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ipshared/64f4/hdl/fifo_generator_v13_2_rfs.vhd,1648394390,vhdl,,,,axi_reg_slice;bin_cntr;bram_fifo_rstlogic;bram_sync_reg;builtin_extdepth;builtin_extdepth_low_latency;builtin_extdepth_v6;builtin_prim;builtin_prim_v6;builtin_top;builtin_top_v6;clk_x_pntrs_builtin;delay;fifo_generator_top;fifo_generator_v13_2_3_builtin;fifo_generator_v13_2_3_pkg;fifo_generator_v13_2_3_synth;input_blk;logic_builtin;output_blk;rd_pe_as;rd_pe_ss;reset_blk_ramfifo;reset_builtin;shft_ram;shft_wrapper;synchronizer_ff;wr_pf_as;wr_pf_ss,,,,,,,,
+C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ipshared/64f4/simulation/fifo_generator_vlog_beh.v,1648394390,verilog,,C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ipshared/64f4/hdl/fifo_generator_v13_2_rfs.v,,fifo_generator_v13_2_3_CONV_VER;fifo_generator_v13_2_3_axic_reg_slice;fifo_generator_v13_2_3_beh_ver_ll_afifo;fifo_generator_v13_2_3_bhv_ver_as;fifo_generator_v13_2_3_bhv_ver_preload0;fifo_generator_v13_2_3_bhv_ver_ss;fifo_generator_v13_2_3_sync_stage;fifo_generator_vlog_beh,,,../../../../../bd/cm3_core/ipshared/85a3;../../../../../bd/cm3_core/ipshared/ea75/rtl;../../../../../bd/cm3_core/ipshared/ec67/hdl,,,,,

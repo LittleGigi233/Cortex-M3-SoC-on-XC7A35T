@@ -1,0 +1,34 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sun Dec 20 19:39:39 2026
+# Process ID: 77508
+# Current directory: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main
+# Command line: vivado.exe -mode batch -nojournal -log C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\build_logs\build.log -notrace -source C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\scripts\ego1_build.tcl
+# Log file: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/build_logs/build.log
+# Journal file: 
+#-----------------------------------------------------------
+source {C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\scripts\ego1_build.tcl} -notrace
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/cm3_core'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP cm3_core_CORTEXM3_AXI_0_0, cache-ID = d23847301b56b5ec; cache size = 44.677 MB.
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP cm3_core_auto_pc_0, cache-ID = d7658707795579a5; cache size = 44.677 MB.
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP cm3_core_axi_gpio_0_1, cache-ID = 252d403250bd5e77; cache size = 44.677 MB.
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP cm3_core_axi_uartlite_0_0, cache-ID = a816a629e8c34912; cache size = 44.677 MB.
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP cm3_core_proc_sys_reset_0_0, cache-ID = 290e3b3166c56fcb; cache size = 44.677 MB.
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP cm3_core_util_vector_logic_0_0, cache-ID = 8a1edf5f0124e4ff; cache size = 44.677 MB.
+INFO: [IP_Flow 19-4993] Using cached IP synthesis design for IP cm3_core_xbar_0, cache-ID = c219430654643a13; cache size = 44.677 MB.
+config_ip_cache: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 396.652 ; gain = 23.645
+[Sun Dec 20 19:40:03 2026] Launched cm3_core_swdio_tri_buffer_0_0_synth_1, cm3_core_clk_wiz_0_0_synth_1, synth_1...
+Run output will be captured here:
+cm3_core_swdio_tri_buffer_0_0_synth_1: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.runs/cm3_core_swdio_tri_buffer_0_0_synth_1/runme.log
+cm3_core_clk_wiz_0_0_synth_1: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.runs/cm3_core_clk_wiz_0_0_synth_1/runme.log
+synth_1: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.runs/synth_1/runme.log
+[Sun Dec 20 19:40:03 2026] Launched impl_1...
+Run output will be captured here: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:00:06 ; elapsed = 00:00:16 . Memory (MB): peak = 396.652 ; gain = 23.645
+[Sun Dec 20 19:40:03 2026] Waiting for impl_1 to finish...

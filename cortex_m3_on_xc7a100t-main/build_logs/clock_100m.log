@@ -1,0 +1,72 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sun Dec 20 19:39:06 2026
+# Process ID: 72700
+# Current directory: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main
+# Command line: vivado.exe -mode batch -nojournal -log C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\build_logs\clock_100m.log -notrace -source C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\scripts\ego1_clock_100m.tcl
+# Log file: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/build_logs/clock_100m.log
+# Journal file: 
+#-----------------------------------------------------------
+source {C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\scripts\ego1_clock_100m.tcl} -notrace
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/cm3_core'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+Adding cell -- xilinx.com:module_ref:swdio_tri_buffer:1.0 - swdio_tri_buffer_0
+Adding cell -- Arm.com:CortexM:CORTEXM3_AXI:1.1 - CORTEXM3_AXI_0
+Adding cell -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_0
+Adding cell -- xilinx.com:ip:axi_interconnect:2.1 - axi_interconnect_0
+Adding cell -- xilinx.com:ip:axi_crossbar:2.1 - xbar
+Adding cell -- xilinx.com:ip:axi_protocol_converter:2.1 - auto_pc
+INFO: [BD 41-434] Could not find an IP with XCI file by name: cm3_core_auto_pc_0 
+Adding cell -- xilinx.com:ip:axi_uartlite:2.0 - axi_uartlite_0
+Adding cell -- xilinx.com:ip:clk_wiz:6.0 - clk_wiz_0
+Adding cell -- xilinx.com:ip:proc_sys_reset:5.0 - proc_sys_reset_0
+Adding cell -- xilinx.com:ip:util_vector_logic:2.0 - util_vector_logic_0
+Adding cell -- xilinx.com:ip:xlconstant:1.1 - xlconstant_0
+Adding cell -- xilinx.com:ip:xlconstant:1.1 - xlconstant_1
+Adding cell -- xilinx.com:ip:xlconstant:1.1 - xlconstant_2
+WARNING: [BD 41-1731] Type mismatch between connected pins: /CORTEXM3_AXI_0/SYSRESETREQ(undef) and /proc_sys_reset_0/mb_debug_sys_rst(rst)
+Successfully read diagram <cm3_core> from BD file <C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/cm3_core.bd>
+INFO: [BD 41-433] 
+Design successfully migrated to use XCI files...
+EGO1_CLK_BEFORE_PRIM=50
+EGO1_CLK_BEFORE_PERIOD=20.000
+EGO1_CLK_BEFORE_MULT=20.000
+EGO1_CLK_BEFORE_DIV=20.000
+EGO1_CLK_AFTER_PRIM=100.000
+EGO1_CLK_AFTER_PERIOD=10.000
+EGO1_CLK_AFTER_MULT=10.000
+EGO1_CLK_AFTER_DIV=20.000
+WARNING: [Arm.com:CortexM:CORTEXM3_AXI:1.1-4] /CORTEXM3_AXI_0: Could not determine interrupt input port type - using default interrupt type Rising Edge. Please change this manually if necessary.
+WARNING: [BD 41-237] Bus Interface property AWUSER_WIDTH does not match between /axi_interconnect_0/s00_couplers/auto_pc/S_AXI(0) and /CORTEXM3_AXI_0/CM3_SYS_AXI3(1)
+WARNING: [BD 41-237] Bus Interface property ARUSER_WIDTH does not match between /axi_interconnect_0/s00_couplers/auto_pc/S_AXI(0) and /CORTEXM3_AXI_0/CM3_SYS_AXI3(1)
+EGO1_BD_VALIDATE_RC=0 MSG=
+Wrote  : <C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\bd\cm3_core\cm3_core.bd> 
+WARNING: [BD 41-1731] Type mismatch between connected pins: /CORTEXM3_AXI_0/SYSRESETREQ(undef) and /proc_sys_reset_0/mb_debug_sys_rst(rst)
+INFO: [BD 41-1662] The design 'cm3_core.bd' is already validated. Therefore parameter propagation will not be re-run.
+VHDL Output written to : C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/synth/cm3_core.v
+VHDL Output written to : C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/sim/cm3_core.v
+VHDL Output written to : C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/hdl/cm3_core_wrapper.v
+INFO: [BD 41-1029] Generation completed for the IP Integrator block CORTEXM3_AXI_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block clk_wiz_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block proc_sys_reset_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block util_vector_logic_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_1 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_2 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_gpio_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_uartlite_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block swdio_tri_buffer_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_interconnect_0/xbar .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_auto_pc_0/cm3_core_auto_pc_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_interconnect_0/s00_couplers/auto_pc .
+INFO: [HWH 41-1378] This design does not contain any "MEMORY" mapped segment for processor CORTEXM3_AXI_0
+Exporting to file C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/hw_handoff/cm3_core.hwh
+Generated Block Design Tcl file C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/hw_handoff/cm3_core_bd.tcl
+Generated Hardware Definition File C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/synth/cm3_core.hwdef
+EGO1_CLOCK_CONFIG_DONE
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 20 19:39:27 2026...

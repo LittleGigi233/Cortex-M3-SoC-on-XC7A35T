@@ -1,0 +1,22 @@
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+[14208795000] uploaded-app UART byte 0x55 (U)
+[14296795000] uploaded-app UART byte 0x50 (P)
+[14384795000] uploaded-app UART byte 0x4c (L)
+[14472795000] uploaded-app UART byte 0x4f (O)
+[14560795000] uploaded-app UART byte 0x41 (A)
+[14648795000] uploaded-app UART byte 0x44 (D)
+[14736795000] uploaded-app UART byte 0x20 ( )
+[14824795000] uploaded-app UART byte 0x44 (D)
+[14912795000] uploaded-app UART byte 0x45 (E)
+[15000795000] uploaded-app UART byte 0x4d (M)
+[15088795000] uploaded-app UART byte 0x4f (O)
+[15176795000] uploaded-app UART byte 0x20 ( )
+[15264795000] uploaded-app UART byte 0x4f (O)
+[15352795000] uploaded-app UART byte 0x4b (K)
+[15440795000] uploaded-app UART byte 0x0d (
+)
+[15528795000] uploaded-app UART byte 0x0a (
+)
+TEST_PASS: bootloader accepted uploaded demo (CRC OK); message='UPLOAD DEMO OK'; LED=10101010
+$finish called at time : 15579034400 ps : File "C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/sim/tb_bootloader_upload.sv" Line 144

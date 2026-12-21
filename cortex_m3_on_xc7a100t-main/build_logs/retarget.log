@@ -1,0 +1,171 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sun Dec 20 19:37:49 2026
+# Process ID: 57152
+# Current directory: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main
+# Command line: vivado.exe -mode batch -nojournal -log C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\build_logs\retarget.log -notrace -source C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\scripts\ego1_retarget.tcl
+# Log file: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/build_logs/retarget.log
+# Journal file: 
+#-----------------------------------------------------------
+source {C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\scripts\ego1_retarget.tcl} -notrace
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/cm3_core'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+open_project: Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 375.629 ; gain = 125.859
+EGO1_PART_BEFORE=xc7a100tfgg484-1
+WARNING: [IP_Flow 19-2162] IP 'cm3_core_CORTEXM3_AXI_0_0' is locked:
+* Current project part 'xc7a35tcsg324-1' and the part 'xc7a100tfgg484-1' used to customize the IP 'cm3_core_CORTEXM3_AXI_0_0' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'cm3_core_util_vector_logic_0_0' is locked:
+* Current project part 'xc7a35tcsg324-1' and the part 'xc7a100tfgg484-1' used to customize the IP 'cm3_core_util_vector_logic_0_0' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-2162] IP 'cm3_core_axi_gpio_0_1' is locked:
+* Current project part 'xc7a35tcsg324-1' and the part 'xc7a100tfgg484-1' used to customize the IP 'cm3_core_axi_gpio_0_1' do not match.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-3571] IP 'cm3_core_swdio_tri_buffer_0_0' is restricted:
+* Module reference source file(s) not found.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+EGO1_PART_AFTER=xc7a35tcsg324-1
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date         : Sun Dec 20 19:37:58 2026
+| Host         : LAPTOP-V29LC6JM running 64-bit major release  (build 9200)
+| Command      : report_ip_status
+------------------------------------------------------------------------------------
+
+IP Status Summary
+
+1. Project IP Status
+--------------------
+Your project uses 11 IP. Some of these IP may have undergone changes in this release of the software. Please review the recommended actions.
+
+More information on the Xilinx versioning policy is available at www.xilinx.com.
+
+Project IP Instances
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| Instance Name                  | Status                         | Recommendation           | Change    | IP Name            | IP      | New Version   | New        | Original Part        |
+|                                |                                |                          | Log       |                    | Version |               | License    |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_CORTEXM3_AXI_0_0      | IP part change                 | Retarget IP              | Change    | Cortex-M3          | 1.1     | 1.1 (Rev. 38) | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          | Log not   |                    | (Rev.   |               |            |                      |
+|                                |                                |                          | available |                    | 38)     |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_axi_gpio_0_1          | IP part change                 | Retarget IP              |  *(1)     | AXI GPIO           | 2.0     | 2.0 (Rev. 20) | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           |                    | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 20)     |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_axi_interconnect_0_0  | IP part change                 | Retarget IP              |  *(2)     | AXI Interconnect   | 2.1     | 2.1 (Rev. 19) | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           |                    | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 19)     |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_axi_uartlite_0_0      | IP part change                 | Retarget IP              |  *(3)     | AXI Uartlite       | 2.0     | 2.0 (Rev. 22) | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           |                    | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 22)     |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_clk_wiz_0_0           | IP part change                 | Retarget IP              |  *(4)     | Clocking Wizard    | 6.0     | 6.0 (Rev. 2)  | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           |                    | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 2)      |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_proc_sys_reset_0_0    | IP part change                 | Retarget IP              |  *(5)     | Processor System   | 5.0     | 5.0 (Rev. 13) | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           | Reset              | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 13)     |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_swdio_tri_buffer_0_0  | Module reference is unresolved | Resolve module reference | Change    | swdio_tri_buffer_v | 1.0     | 1.0 (Rev. 1)  | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          | Log not   |                    | (Rev.   |               |            |                      |
+|                                |                                |                          | available |                    | 1)      |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_util_vector_logic_0_0 | IP part change                 | Retarget IP              |  *(6)     | Utility Vector     | 2.0     | 2.0 (Rev. 1)  | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           | Logic              | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 1)      |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_xlconstant_0_0        | IP part change                 | Retarget IP              |  *(7)     | Constant           | 1.1     | 1.1 (Rev. 5)  | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           |                    | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 5)      |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_xlconstant_0_1        | IP part change                 | Retarget IP              |  *(8)     | Constant           | 1.1     | 1.1 (Rev. 5)  | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           |                    | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 5)      |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_xlconstant_1_0        | IP part change                 | Retarget IP              |  *(9)     | Constant           | 1.1     | 1.1 (Rev. 5)  | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           |                    | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 5)      |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+*(1) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/axi_gpio_v2_0/doc/axi_gpio_v2_0_changelog.txt
+*(2) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/axi_interconnect_v2_1/doc/axi_interconnect_v2_1_changelog.txt
+*(3) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/axi_uartlite_v2_0/doc/axi_uartlite_v2_0_changelog.txt
+*(4) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/clk_wiz_v6_0/doc/clk_wiz_v6_0_changelog.txt
+*(5) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/proc_sys_reset_v5_0/doc/proc_sys_reset_v5_0_changelog.txt
+*(6) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/util_vector_logic_v2_0/doc/util_vector_logic_v2_0_changelog.txt
+*(7) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/xlconstant_v1_1/doc/xlconstant_v1_1_changelog.txt
+*(8) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/xlconstant_v1_1/doc/xlconstant_v1_1_changelog.txt
+*(9) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/xlconstant_v1_1/doc/xlconstant_v1_1_changelog.txt
+
+
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/cm3_core'.
+Adding cell -- Arm.com:CortexM:CORTEXM3_AXI:1.1 - CORTEXM3_AXI_0
+Adding cell -- xilinx.com:ip:clk_wiz:6.0 - clk_wiz_0
+Adding cell -- xilinx.com:ip:proc_sys_reset:5.0 - proc_sys_reset_0
+Adding cell -- xilinx.com:ip:axi_interconnect:2.1 - axi_interconnect_0
+Adding cell -- xilinx.com:ip:axi_crossbar:2.1 - xbar
+Adding cell -- xilinx.com:ip:axi_protocol_converter:2.1 - auto_pc
+Adding cell -- xilinx.com:ip:util_vector_logic:2.0 - util_vector_logic_0
+Adding cell -- xilinx.com:ip:xlconstant:1.1 - xlconstant_0
+Adding cell -- xilinx.com:ip:xlconstant:1.1 - xlconstant_1
+Adding cell -- xilinx.com:ip:xlconstant:1.1 - xlconstant_2
+Adding cell -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_0
+Adding cell -- xilinx.com:ip:axi_uartlite:2.0 - axi_uartlite_0
+Adding cell -- xilinx.com:module_ref:swdio_tri_buffer:1.0 - swdio_tri_buffer_0
+WARNING: [BD 41-1731] Type mismatch between connected pins: /CORTEXM3_AXI_0/SYSRESETREQ(undef) and /proc_sys_reset_0/mb_debug_sys_rst(rst)
+Successfully read diagram <cm3_core> from BD file <C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/cm3_core.bd>
+Upgrading 'C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/cm3_core.bd'
+INFO: [IP_Flow 19-3420] Updated cm3_core_CORTEXM3_AXI_0_0 to use current project options
+WARNING: [BD 41-1731] Type mismatch between connected pins: /proc_sys_reset_0/mb_debug_sys_rst(rst) and /CORTEXM3_AXI_0_upgraded_ipi/SYSRESETREQ(undef)
+INFO: [IP_Flow 19-3420] Updated cm3_core_axi_gpio_0_1 to use current project options
+INFO: [IP_Flow 19-3420] Updated cm3_core_axi_interconnect_0_0 to use current project options
+INFO: [IP_Flow 19-3420] Updated cm3_core_axi_uartlite_0_0 to use current project options
+INFO: [IP_Flow 19-3420] Updated cm3_core_clk_wiz_0_0 to use current project options
+INFO: [IP_Flow 19-3420] Updated cm3_core_proc_sys_reset_0_0 to use current project options
+WARNING: [BD 41-1731] Type mismatch between connected pins: /CORTEXM3_AXI_0/SYSRESETREQ(undef) and /proc_sys_reset_0_upgraded_ipi/mb_debug_sys_rst(rst)
+INFO: [IP_Flow 19-3420] Updated cm3_core_util_vector_logic_0_0 to use current project options
+INFO: [IP_Flow 19-3420] Updated cm3_core_xlconstant_0_0 to use current project options
+INFO: [IP_Flow 19-3420] Updated cm3_core_xlconstant_0_1 to use current project options
+INFO: [IP_Flow 19-3420] Updated cm3_core_xlconstant_1_0 to use current project options
+Wrote  : <C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\bd\cm3_core\cm3_core.bd> 
+upgrade_ip: Time (s): cpu = 00:00:07 ; elapsed = 00:00:15 . Memory (MB): peak = 586.531 ; gain = 210.902
+EGO1_UPGRADE_RC=0 MSG=c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_CORTEXM3_AXI_0_0/cm3_core_CORTEXM3_AXI_0_0.xci c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_axi_gpio_0_1/cm3_core_axi_gpio_0_1.xci c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_axi_interconnect_0_0/cm3_core_axi_interconnect_0_0.xci c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_axi_uartlite_0_0/cm3_core_axi_uartlite_0_0.xci c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_clk_wiz_0_0/cm3_core_clk_wiz_0_0.xci c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_proc_sys_reset_0_0/cm3_core_proc_sys_reset_0_0.xci c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_util_vector_logic_0_0/cm3_core_util_vector_logic_0_0.xci c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_xlconstant_0_0/cm3_core_xlconstant_0_0.xci c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_xlconstant_0_1/cm3_core_xlconstant_0_1.xci c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_xlconstant_1_0/cm3_core_xlconstant_1_0.xci
+EGO1_CORE_IP=cm3_core_CORTEXM3_AXI_0_0 LOCKED=0
+EGO1_ITCM_INIT_RAM=true
+EGO1_ITCM_INIT_FILE=C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/sim/itcm_init.hex
+WARNING: [Arm.com:CortexM:CORTEXM3_AXI:1.1-4] /CORTEXM3_AXI_0: Could not determine interrupt input port type - using default interrupt type Rising Edge. Please change this manually if necessary.
+WARNING: [BD 41-237] Bus Interface property AWUSER_WIDTH does not match between /axi_interconnect_0/s00_couplers/auto_pc/S_AXI(0) and /CORTEXM3_AXI_0/CM3_SYS_AXI3(1)
+WARNING: [BD 41-237] Bus Interface property ARUSER_WIDTH does not match between /axi_interconnect_0/s00_couplers/auto_pc/S_AXI(0) and /CORTEXM3_AXI_0/CM3_SYS_AXI3(1)
+Wrote  : <C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\bd\cm3_core\cm3_core.bd> 
+VHDL Output written to : C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/synth/cm3_core.v
+VHDL Output written to : C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/sim/cm3_core.v
+VHDL Output written to : C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/hdl/cm3_core_wrapper.v
+INFO: [BD 41-1029] Generation completed for the IP Integrator block CORTEXM3_AXI_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block clk_wiz_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block proc_sys_reset_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block util_vector_logic_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_1 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_2 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_gpio_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_uartlite_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block swdio_tri_buffer_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_interconnect_0/xbar .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_auto_pc_0/cm3_core_auto_pc_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_interconnect_0/s00_couplers/auto_pc .
+INFO: [HWH 41-1378] This design does not contain any "MEMORY" mapped segment for processor CORTEXM3_AXI_0
+Exporting to file C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/hw_handoff/cm3_core.hwh
+Generated Block Design Tcl file C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/hw_handoff/cm3_core_bd.tcl
+Generated Hardware Definition File C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/synth/cm3_core.hwdef
+generate_target: Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 683.512 ; gain = 96.980
+EGO1_RETARGET_DONE part=xc7a35tcsg324-1
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 20 19:38:25 2026...

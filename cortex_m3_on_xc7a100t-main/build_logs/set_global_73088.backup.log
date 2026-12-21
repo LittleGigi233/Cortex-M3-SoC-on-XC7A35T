@@ -1,0 +1,46 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sun Dec 20 19:44:00 2026
+# Process ID: 73088
+# Current directory: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main
+# Command line: vivado.exe -mode batch -nojournal -log C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\build_logs\set_global.log -notrace -source C:\Users\86135\AppData\Local\Temp\cm3_set_global.tcl
+# Log file: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/build_logs/set_global.log
+# Journal file: 
+#-----------------------------------------------------------
+source {C:\Users\86135\AppData\Local\Temp\cm3_set_global.tcl} -notrace
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/cm3_core'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+WARNING: [Vivado 12-1017] Problems encountered:
+1. PID not specified
+
+BEFORE_MODE=Hierarchical
+SET_MODE_RC=0 MSG= MODE=None
+WARNING: [BD 41-1731] Type mismatch between connected pins: /CORTEXM3_AXI_0/SYSRESETREQ(undef) and /proc_sys_reset_0/mb_debug_sys_rst(rst)
+INFO: [BD 41-1662] The design 'cm3_core.bd' is already validated. Therefore parameter propagation will not be re-run.
+VHDL Output written to : C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/synth/cm3_core.v
+VHDL Output written to : C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/sim/cm3_core.v
+VHDL Output written to : C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/hdl/cm3_core_wrapper.v
+INFO: [BD 41-1029] Generation completed for the IP Integrator block CORTEXM3_AXI_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block clk_wiz_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block proc_sys_reset_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block util_vector_logic_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_1 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block xlconstant_2 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_gpio_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_uartlite_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block swdio_tri_buffer_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_interconnect_0/xbar .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block axi_interconnect_0/s00_couplers/auto_pc .
+INFO: [HWH 41-1378] This design does not contain any "MEMORY" mapped segment for processor CORTEXM3_AXI_0
+Exporting to file C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/hw_handoff/cm3_core.hwh
+Generated Block Design Tcl file C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/hw_handoff/cm3_core_bd.tcl
+Generated Hardware Definition File C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/synth/cm3_core.hwdef
+generate_target: Time (s): cpu = 00:00:02 ; elapsed = 00:00:08 . Memory (MB): peak = 500.590 ; gain = 122.922
+ERROR: [Common 17-163] Missing value for option 'name', please type 'save_project_as -help' for usage info.
+INFO: [Common 17-206] Exiting Vivado at Sun Dec 20 19:44:17 2026...

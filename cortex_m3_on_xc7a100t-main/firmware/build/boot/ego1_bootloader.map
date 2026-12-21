@@ -1,0 +1,159 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\startup.o
+ .data          0x00000000        0x0 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\startup.o
+ .bss           0x00000000        0x0 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\startup.o
+ .group         0x00000000        0xc C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ .group         0x00000000        0xc C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ .text          0x00000000        0x0 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ .data          0x00000000        0x0 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ .bss           0x00000000        0x0 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ .comment       0x00000000       0x3a C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ .text          0x00000000        0x0 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\boot_jump.o
+ .data          0x00000000        0x0 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\boot_jump.o
+ .bss           0x00000000        0x0 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\boot_jump.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+ITCM             0x00000000         0x00004000         xr
+DTCM             0x20000000         0x00010000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\startup.o
+LOAD C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+LOAD C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\boot_jump.o
+
+.text           0x00000000      0x3d0
+ *(.vectors)
+ .vectors       0x00000000       0x40 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\startup.o
+                0x00000000                g_vectors
+ *(.text*)
+ .text.Reset_Handler
+                0x00000040       0x48 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\startup.o
+                0x00000040                Reset_Handler
+ .text.uart_putc
+                0x00000088       0x10 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ .text.uart_puts
+                0x00000098       0x12 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ *fill*         0x000000aa        0x2 
+ .text.uart_try_getc
+                0x000000ac       0x18 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ .text.valid_application
+                0x000000c4       0x38 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ .text.upload_failed
+                0x000000fc       0x18 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ .text.start_application
+                0x00000114       0x44 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ .text.SysTick_Handler
+                0x00000158       0x10 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+                0x00000158                SysTick_Handler
+ .text.Default_Handler
+                0x00000168        0x4 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+                0x00000168                Default_Handler
+ .text.startup.main
+                0x0000016c      0x154 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+                0x0000016c                main
+ .text.jump_to_app
+                0x000002c0       0x18 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\boot_jump.o
+                0x000002c0                jump_to_app
+ *(.rodata*)
+ .rodata.upload_failed.str1.1
+                0x000002d8       0xf8 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+                                 0x2f (size before relaxing)
+ .rodata.start_application.str1.1
+                0x000003d0       0x56 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ .rodata.main.str1.1
+                0x000003d0       0x73 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+                0x00000444                        . = ALIGN (0x4)
+
+.glue_7         0x000003d0        0x0
+ .glue_7        0x000003d0        0x0 linker stubs
+
+.glue_7t        0x000003d0        0x0
+ .glue_7t       0x000003d0        0x0 linker stubs
+
+.vfp11_veneer   0x000003d0        0x0
+ .vfp11_veneer  0x000003d0        0x0 linker stubs
+
+.v4_bx          0x000003d0        0x0
+ .v4_bx         0x000003d0        0x0 linker stubs
+
+.iplt           0x000003d0        0x0
+ .iplt          0x000003d0        0x0 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\startup.o
+
+.rel.dyn        0x000003d0        0x0
+ .rel.iplt      0x000003d0        0x0 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\startup.o
+
+.data           0x20000000        0x0 load address 0x000003d0
+                0x20000000                        __data_start = .
+ *(.data*)
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        __data_end = .
+                0x000003d0                        __data_load = LOADADDR (.data)
+
+.igot.plt       0x20000000        0x0 load address 0x000003d0
+ .igot.plt      0x20000000        0x0 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\startup.o
+
+.bss            0x20000000        0x4 load address 0x000003d0
+                0x20000000                        __bss_start = .
+ *(.bss*)
+ .bss.boot_ticks
+                0x20000000        0x4 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ *(COMMON)
+                0x20000004                        . = ALIGN (0x4)
+                0x20000004                        __bss_end = .
+                0x20010000                        __stack_top = (ORIGIN (DTCM) + LENGTH (DTCM))
+
+/DISCARD/
+ *(.ARM.exidx*)
+ *(.comment)
+OUTPUT(C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\ego1_bootloader.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2f
+ .ARM.attributes
+                0x00000000       0x21 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\startup.o
+ .ARM.attributes
+                0x00000021       0x2d C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ .ARM.attributes
+                0x0000004e       0x21 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\boot_jump.o
+
+.debug_info     0x00000000      0x60d
+ .debug_info    0x00000000      0x60d C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+
+.debug_abbrev   0x00000000      0x330
+ .debug_abbrev  0x00000000      0x330 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+
+.debug_loclists
+                0x00000000      0x240
+ .debug_loclists
+                0x00000000      0x240 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+
+.debug_aranges  0x00000000       0x60
+ .debug_aranges
+                0x00000000       0x60 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+
+.debug_rnglists
+                0x00000000       0x9e
+ .debug_rnglists
+                0x00000000       0x9e C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+
+.debug_macro    0x00000000      0xe92
+ .debug_macro   0x00000000       0x84 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ .debug_macro   0x00000084      0xac0 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+ .debug_macro   0x00000b44      0x34e C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+
+.debug_line     0x00000000      0x503
+ .debug_line    0x00000000      0x503 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+
+.debug_str      0x00000000     0x3ab5
+ .debug_str     0x00000000     0x3ab5 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o
+                               0x3c22 (size before relaxing)
+
+.debug_frame    0x00000000       0xcc
+ .debug_frame   0x00000000       0xcc C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\firmware\build\boot\bootloader.o

@@ -1,0 +1,129 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Tue Dec  1 11:04:27 2026
+# Process ID: 111832
+# Current directory: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent92928 C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\vivado_prj\vivado_prj.xpr
+# Log file: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado.log
+# Journal file: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/cm3_core'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+WARNING: [BD 41-1661] One or more IPs have been locked in the design 'cm3_core.bd'. Please run report_ip_status for more details and recommendations on how to fix this issue.
+List of locked IPs:
+cm3_core_xbar_0
+cm3_core_CORTEXM3_AXI_0_0
+cm3_core_clk_wiz_0_0
+cm3_core_proc_sys_reset_0_0
+cm3_core_util_vector_logic_0_0
+cm3_core_axi_interconnect_0_0
+cm3_core_xlconstant_0_0
+cm3_core_xlconstant_0_1
+cm3_core_xlconstant_1_0
+cm3_core_axi_gpio_0_1
+cm3_core_axi_uartlite_0_0
+cm3_core_auto_pc_0
+
+open_project: Time (s): cpu = 00:00:33 ; elapsed = 00:00:17 . Memory (MB): peak = 804.336 ; gain = 216.879
+update_compile_order -fileset sources_1
+launch_simulation
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'C:/Xilinx/Vivado/2018.3/data/xsim/xsim.ini' copied to run dir:'C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_hdl' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_top_hdl_vlog.prj"
+"xvhdl --incr --relax -prj tb_top_hdl_vhdl.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto 0c61d9699af945a49d5075814f3a2dcd --incr --debug typical --relax --mt 2 -L xil_defaultlib -L lib_cdc_v1_0_2 -L proc_sys_reset_v5_0_13 -L generic_baseblocks_v2_1_0 -L axi_infrastructure_v1_1_0 -L axi_register_slice_v2_1_18 -L fifo_generator_v13_2_3 -L axi_data_fifo_v2_1_17 -L axi_crossbar_v2_1_19 -L util_vector_logic_v2_0_1 -L xlconstant_v1_1_5 -L axi_lite_ipif_v3_0_4 -L interrupt_control_v3_1_4 -L axi_gpio_v2_0_20 -L lib_pkg_v1_0_2 -L lib_srl_fifo_v1_0_2 -L axi_uartlite_v2_0_22 -L axi_protocol_converter_v2_1_18 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_top_hdl_behav xil_defaultlib.tb_top_hdl xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_top_hdl_behav -key {Behavioral:sim_1:Functional:tb_top_hdl} -tclbatch {tb_top_hdl.tcl} -protoinst "protoinst_files/cm3_core.protoinst" -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/cm3_core.protoinst
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//CORTEXM3_AXI_0/CM3_SYS_AXI3
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_gpio_0/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_interconnect_0/M00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_interconnect_0/M01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_interconnect_0/S00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_interconnect_0/m00_couplers/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_interconnect_0/m00_couplers/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_interconnect_0/m01_couplers/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_interconnect_0/m01_couplers/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_interconnect_0/s00_couplers/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_interconnect_0/s00_couplers/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_interconnect_0/s00_couplers/auto_pc/M_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_interconnect_0/s00_couplers/auto_pc/S_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_interconnect_0/xbar/M00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_interconnect_0/xbar/M01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_interconnect_0/xbar/S00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_top_hdl/dut/cm3_core_wrapper_ut0/cm3_core_i//axi_uartlite_0/S_AXI
+Time resolution is 1 ps
+source tb_top_hdl.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+                   0  LED = 0000
+xsim: Time (s): cpu = 00:00:13 ; elapsed = 00:00:06 . Memory (MB): peak = 919.258 ; gain = 41.516
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_top_hdl_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:18 ; elapsed = 00:00:17 . Memory (MB): peak = 919.258 ; gain = 41.516
+run 5 ms
+run: Time (s): cpu = 00:00:32 ; elapsed = 00:01:41 . Memory (MB): peak = 923.777 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+INFO: [Vivado 12-5698] Checking validity of IPs in the design for the 'XSim' simulator...
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.sim/sim_1/behav/xsim'
+INFO: [Vivado 12-4795] Using compiled simulation libraries for IPs
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'C:/Xilinx/Vivado/2018.3/data/xsim/xsim.ini' copied to run dir:'C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top_hdl' in fileset 'sim_1'...
+WARNING: [SIM-utils-52] IP component XML file does not exist: 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_auto_pc_0/cm3_core_auto_pc_0.xml'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_top_hdl_vlog.prj"
+ERROR: [XSIM 43-4316] Can not find file: c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ipshared/6c9d/hdl/axi_crossbar_v2_1_vl_rfs.v
+"xvhdl --incr --relax -prj tb_top_hdl_vhdl.prj"
+ERROR: [XSIM 43-4316] Can not find file: c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ipshared/a7c9/hdl/axi_gpio_v2_0_vh_rfs.vhd
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-99] Step results log file:'C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.sim/sim_1/behav/xsim/xvlog.log'
+ERROR: [USF-XSim-62] 'compile' step failed with error(s). Please check the Tcl console output or 'C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado_prj/vivado_prj.sim/sim_1/behav/xsim/xvlog.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 11:13:56 2026...

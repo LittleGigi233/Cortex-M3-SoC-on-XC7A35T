@@ -1,0 +1,129 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Tue Dec  1 11:12:55 2026
+# Process ID: 113120
+# Current directory: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main
+# Command line: vivado.exe -mode batch -notrace -source sim/setup_and_run_sim.tcl
+# Log file: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/vivado.log
+# Journal file: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main\vivado.jou
+#-----------------------------------------------------------
+source sim/setup_and_run_sim.tcl -notrace
+SIM_DIR      = C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/sim
+PROJECT_ROOT = C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/cm3_core'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+WARNING: [BD 41-1661] One or more IPs have been locked in the design 'cm3_core.bd'. Please run report_ip_status for more details and recommendations on how to fix this issue.
+List of locked IPs:
+cm3_core_xbar_0
+cm3_core_CORTEXM3_AXI_0_0
+cm3_core_clk_wiz_0_0
+cm3_core_proc_sys_reset_0_0
+cm3_core_util_vector_logic_0_0
+cm3_core_axi_interconnect_0_0
+cm3_core_xlconstant_0_0
+cm3_core_xlconstant_0_1
+cm3_core_xlconstant_1_0
+cm3_core_axi_gpio_0_1
+cm3_core_axi_uartlite_0_0
+cm3_core_auto_pc_0
+
+open_project: Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 377.523 ; gain = 126.879
+===== IP STATUS BEFORE =====
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
+| Date         : Tue Dec  1 11:13:03 2026
+| Host         : LAPTOP-V29LC6JM running 64-bit major release  (build 9200)
+| Command      : report_ip_status
+------------------------------------------------------------------------------------
+
+IP Status Summary
+
+1. Project IP Status
+--------------------
+Your project uses 11 IP. Some of these IP may have undergone changes in this release of the software. Please review the recommended actions.
+
+More information on the Xilinx versioning policy is available at www.xilinx.com.
+
+Project IP Instances
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| Instance Name                  | Status                         | Recommendation           | Change    | IP Name            | IP      | New Version   | New        | Original Part        |
+|                                |                                |                          | Log       |                    | Version |               | License    |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_CORTEXM3_AXI_0_0      | IP part change                 | Retarget IP              | Change    | Cortex-M3          | 1.1     | 1.1 (Rev. 38) | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          | Log not   |                    | (Rev.   |               |            |                      |
+|                                |                                |                          | available |                    | 38)     |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_axi_gpio_0_1          | IP part change                 | Retarget IP              |  *(1)     | AXI GPIO           | 2.0     | 2.0 (Rev. 20) | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           |                    | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 20)     |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_axi_interconnect_0_0  | IP part change                 | Retarget IP              |  *(2)     | AXI Interconnect   | 2.1     | 2.1 (Rev. 19) | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           |                    | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 19)     |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_axi_uartlite_0_0      | IP part change                 | Retarget IP              |  *(3)     | AXI Uartlite       | 2.0     | 2.0 (Rev. 22) | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           |                    | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 22)     |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_clk_wiz_0_0           | IP part change                 | Retarget IP              |  *(4)     | Clocking Wizard    | 6.0     | 6.0 (Rev. 2)  | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           |                    | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 2)      |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_proc_sys_reset_0_0    | IP part change                 | Retarget IP              |  *(5)     | Processor System   | 5.0     | 5.0 (Rev. 13) | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           | Reset              | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 13)     |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_swdio_tri_buffer_0_0  | Module reference is unresolved | Resolve module reference | Change    | swdio_tri_buffer_v | 1.0     | 1.0 (Rev. 1)  | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          | Log not   |                    | (Rev.   |               |            |                      |
+|                                |                                |                          | available |                    | 1)      |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_util_vector_logic_0_0 | IP part change                 | Retarget IP              |  *(6)     | Utility Vector     | 2.0     | 2.0 (Rev. 1)  | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           | Logic              | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 1)      |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_xlconstant_0_0        | IP part change                 | Retarget IP              |  *(7)     | Constant           | 1.1     | 1.1 (Rev. 5)  | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           |                    | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 5)      |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_xlconstant_0_1        | IP part change                 | Retarget IP              |  *(8)     | Constant           | 1.1     | 1.1 (Rev. 5)  | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           |                    | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 5)      |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+| cm3_core_xlconstant_1_0        | IP part change                 | Retarget IP              |  *(9)     | Constant           | 1.1     | 1.1 (Rev. 5)  | Included   | xc7a100tfgg484-1     |
+|                                |                                |                          |           |                    | (Rev.   |               |            |                      |
+|                                |                                |                          |           |                    | 5)      |               |            |                      |
++--------------------------------+--------------------------------+--------------------------+-----------+--------------------+---------+---------------+------------+----------------------+
+*(1) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/axi_gpio_v2_0/doc/axi_gpio_v2_0_changelog.txt
+*(2) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/axi_interconnect_v2_1/doc/axi_interconnect_v2_1_changelog.txt
+*(3) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/axi_uartlite_v2_0/doc/axi_uartlite_v2_0_changelog.txt
+*(4) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/clk_wiz_v6_0/doc/clk_wiz_v6_0_changelog.txt
+*(5) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/proc_sys_reset_v5_0/doc/proc_sys_reset_v5_0_changelog.txt
+*(6) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/util_vector_logic_v2_0/doc/util_vector_logic_v2_0_changelog.txt
+*(7) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/xlconstant_v1_1/doc/xlconstant_v1_1_changelog.txt
+*(8) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/xlconstant_v1_1/doc/xlconstant_v1_1_changelog.txt
+*(9) c:/Xilinx/Vivado/2018.3/data/ip/xilinx/xlconstant_v1_1/doc/xlconstant_v1_1_changelog.txt
+
+
+IP_NAME   = cm3_core_CORTEXM3_AXI_0_0
+IS_LOCKED = 1
+Running upgrade_ip ...
+IS_LOCKED AFTER = 0
+===== ITCM/INIT PROPERTIES =====
+WARNING: [Vivado 12-3672] The is_managed property should only be queried on the file object representing this IP. Use the get_files command to access file objects.
+WARNING: [Vivado 12-3670] The generate_synth_checkpoint property should only be queried on the file object representing this IP. Use the get_files command to access file objects.
+CONFIG.DTCM_INIT_FILE = 
+CONFIG.DTCM_INIT_RAM = false
+CONFIG.ITCM_INIT_FILE = 
+CONFIG.ITCM_INIT_RAM = false
+CONFIG.ITCM_SIZE = "0111"
+DEFINITION_SOURCE = package_project
+ITCM_INIT_RAM  = true
+ITCM_INIT_FILE = C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/sim/itcm_init.hex
+ERROR: [Vivado 12-3563] The Nested sub-design 'C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/bd/cm3_core/ip/cm3_core_CORTEXM3_AXI_0_0/cm3_core_CORTEXM3_AXI_0_0.xci' can only be generated by its parent sub-design.
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 11:13:21 2026...

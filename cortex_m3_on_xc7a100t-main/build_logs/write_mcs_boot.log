@@ -1,0 +1,33 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Dec 21 20:00:59 2026
+# Process ID: 77312
+# Current directory: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main
+# Command line: vivado.exe -mode batch -nojournal -log C:\Users\86135\Desktop\cortex_m3_on_xc7a100t-main\build_logs\write_mcs_boot.log -notrace -source C:\Users\86135\AppData\Local\Temp\cm3_write_mcs_boot.tcl
+# Log file: C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/build_logs/write_mcs_boot.log
+# Journal file: 
+#-----------------------------------------------------------
+source {C:\Users\86135\AppData\Local\Temp\cm3_write_mcs_boot.tcl} -notrace
+Command: write_cfgmem -format mcs -interface SPIX4 -size 16 -loadbit {up 0x00000000 C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/flash/EGO1_CortexM3_Bootloader_Flow8_40MHz.bit} -force -file C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/flash/EGO1_CortexM3_Bootloader_Flow8_40MHz.mcs
+Creating config memory files...
+Creating bitstream load up from address 0x00000000
+Loading bitfile C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/flash/EGO1_CortexM3_Bootloader_Flow8_40MHz.bit
+Writing file C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/flash/EGO1_CortexM3_Bootloader_Flow8_40MHz.mcs
+Writing log file C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/flash/EGO1_CortexM3_Bootloader_Flow8_40MHz.prm
+===================================
+Configuration Memory information
+===================================
+File Format        MCS
+Interface          SPIX4
+Size               16M
+Start Address      0x00000000
+End Address        0x00FFFFFF
+
+Addr1         Addr2         Date                    File(s)
+0x00000000    0x00100E33    Dec 21 20:00:31 2026    C:/Users/86135/Desktop/cortex_m3_on_xc7a100t-main/flash/EGO1_CortexM3_Bootloader_Flow8_40MHz.bit
+0 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+write_cfgmem completed successfully
+MCS_BOOT_DONE
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 21 20:01:05 2026...
